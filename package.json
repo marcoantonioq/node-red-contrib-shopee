@@ -1,0 +1,27 @@
+{
+  "name": "node-red-contrib-shopee",
+  "version": "1.0.0",
+  "description": "Gerador de links de afiliado Shopee via API GraphQL",
+  "main": "shopee-node.js",
+  "keywords": [
+    "node-red",
+    "shopee",
+    "affiliate",
+    "graphql",
+    "link-generator"
+  ],
+  "author": "Marco Antonio",
+  "license": "MIT",
+  "node-red": {
+    "nodes": {
+      "shopee-gen": "shopee-node.js"
+    }
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marcoantonioq/node-red-contrib-shopee.git"
+  }
+}
